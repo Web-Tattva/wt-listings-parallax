@@ -1,22 +1,10 @@
-import { Inter, Plus_Jakarta_Sans } from "next/font/google";
-
 /**
- * Fonts are self-hosted at build time by next/font (no request to Google from the browser).
- * To change a font: swap the import and keep the `variable` names, which
- * src/app/globals.css maps to `font-sans` (body) and `font-heading`.
- * next/font needs literal options, so fonts live here and not in tokens.ts.
+ * Active font pairing.
+ *
+ * Swap the import between:
+ * - "./font-pairings/editorial" (Fraunces + Plus Jakarta Sans — storytelling, heritage tours, boutique travel)
+ * - "./font-pairings/modern"    (Outfit + Inter — clean directories, real estate, automotive)
+ *
+ * Only the active pairing is imported so next/font does not preload unused fonts.
  */
-export const fontBody = Inter({
-  subsets: ["latin"],
-  display: "swap",
-  variable: "--wt-font-body",
-});
-
-export const fontHeading = Plus_Jakarta_Sans({
-  subsets: ["latin"],
-  display: "swap",
-  weight: ["600", "700", "800"],
-  variable: "--wt-font-heading",
-});
-
-export const fontVariables = `${fontBody.variable} ${fontHeading.variable}`;
+export { fontBody, fontHeading, fontVariables } from "./font-pairings/editorial";

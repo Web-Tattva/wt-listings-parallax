@@ -1,5 +1,62 @@
 [
-  { "name": "Asha Patil", "role": "Founder", "bio": "Started the business in 2015 and still leads every new project.", "sample": true },
-  { "name": "Rahul Deshmukh", "role": "Operations lead", "bio": "Makes sure every visit happens on time and to standard.", "sample": true },
-  { "name": "Neha Kulkarni", "role": "Customer care", "bio": "Your first point of contact for bookings and questions.", "sample": true }
+  {
+    "slug": "raghav-rathore",
+    "name": "Raghavendra Rathore (Sample)",
+    "role": "Lead Heritage & Desert Director",
+    "bio": "14 years curating slow-travel Rajasthan circuits, private fort walks, and desert camp logistics from Jaipur.",
+    "photo": {
+      "src": "/images/guide-ridge.webp",
+      "alt": "Expedition leader overlooking mountain ridge at golden hour",
+      "width": 800,
+      "height": 800
+    },
+    "phone": "+91 141 555 0193",
+    "whatsapp": "911415550193",
+    "email": "raghav@aravallitrails.example",
+    "licenseId": "MOT-RJ-2041",
+    "areas": ["rajasthan", "varanasi"],
+    "specialties": ["Heritage Forts", "Custom Family Circuits", "Culinary Walks"],
+    "experienceYears": 14,
+    "sample": true
+  },
+  {
+    "slug": "tashi-namgyal",
+    "name": "Tashi Namgyal (Sample)",
+    "role": "Trans-Himalayan Expedition Lead",
+    "bio": "Certified mountaineering and wilderness first-responder leading overland journeys across Ladakh, Spiti, and Kashmir.",
+    "photo": {
+      "src": "/images/guide-trail.webp",
+      "alt": "Mountain trail guide walking across green Himalayan slope",
+      "width": 800,
+      "height": 800
+    },
+    "phone": "+91 141 555 0194",
+    "whatsapp": "911415550194",
+    "email": "tashi@aravallitrails.example",
+    "licenseId": "IMF-HP-1182",
+    "areas": ["himalayas", "kashmir"],
+    "specialties": ["High-Altitude Logistics", "Alpine Treks", "Photography Tours"],
+    "experienceYears": 11,
+    "sample": true
+  },
+  {
+    "slug": "meera-nair",
+    "name": "Meera Nair (Sample)",
+    "role": "South & Northeast Trails Curator",
+    "bio": "Designs slow coastal, backwater, and heritage journeys across Kerala, Hampi, and Meghalaya with vetted eco-stays.",
+    "photo": {
+      "src": "/images/guide-ghats.webp",
+      "alt": "Wooden boats moored along calm river ghats at dawn",
+      "width": 800,
+      "height": 800
+    },
+    "phone": "+91 141 555 0195",
+    "whatsapp": "911415550195",
+    "email": "meera@aravallitrails.example",
+    "licenseId": "KTD-KL-0894",
+    "areas": ["kerala", "deccan-northeast"],
+    "specialties": ["Backwater Cruises", "Eco-Lodges", "Solo & Women-Led Groups"],
+    "experienceYears": 9,
+    "sample": true
+  }
 ]

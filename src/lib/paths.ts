@@ -8,3 +8,7 @@ export function normalizePath(path: string): string {
   if (path === "/") return "/";
   return path.replace(/\/+$/, "") || "/";
 }
+
+export function listingPath(slug: string): string {
+  return `/listings/${slug}`;
+}

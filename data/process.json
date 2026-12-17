@@ -1,0 +1,26 @@
+[
+  {
+    "step": "01",
+    "icon": "search",
+    "title": "Explore & Compare",
+    "description": "Filter tours by region, travel style, or INR budget and compare up to three itineraries side by side."
+  },
+  {
+    "step": "02",
+    "icon": "route",
+    "title": "Customise Your Pace",
+    "description": "Speak with a regional director to adjust hotel tiers, departure dates, or add private experiences."
+  },
+  {
+    "step": "03",
+    "icon": "badge-check",
+    "title": "Lock Permits & Stays",
+    "description": "Confirm with a 25% booking deposit; we handle Inner Line Permits, train/flight transfers, and room blocks."
+  },
+  {
+    "step": "04",
+    "icon": "compass",
+    "title": "Travel With Support",
+    "description": "Meet your vetted driver and local guide on arrival, backed by our 24×7 Jaipur operations desk."
+  }
+]

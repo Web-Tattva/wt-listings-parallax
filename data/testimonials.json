@@ -1,5 +1,29 @@
 [
-  { "name": "Priya S.", "location": "Kothrud", "quote": "On time, polite and the price was exactly what they quoted. Highly recommended.", "rating": 5, "sample": true },
-  { "name": "Amit K.", "location": "Baner", "quote": "Booked on WhatsApp in the morning and the job was done the same afternoon.", "rating": 5, "sample": true },
-  { "name": "Sneha R.", "location": "Viman Nagar", "quote": "Clear explanations and great follow-up. We have signed up for the annual plan.", "rating": 4, "sample": true }
+  {
+    "name": "Ananya & Vikram Deshmukh (Sample)",
+    "role": "Pune · Royal Rajasthan Circuit",
+    "quote": "Our Jaipur–Udaipur–Jaisalmer trip felt effortless. Every haveli was spotless, our driver knew the quietest sunset spots, and the day-wise itinerary matched reality.",
+    "rating": 5,
+    "areaSlug": "rajasthan",
+    "date": "2026-02-14",
+    "sample": true
+  },
+  {
+    "name": "Siddharth Kulkarni (Sample)",
+    "role": "Bengaluru · Spiti Overland",
+    "quote": "Acclimatisation was handled sensibly — no rushed climbs. Tashi's team carried oxygen cylinders and kept our small group comfortable across Kunzum Pass.",
+    "rating": 5,
+    "areaSlug": "himalayas",
+    "date": "2026-06-22",
+    "sample": true
+  },
+  {
+    "name": "Priya Menon (Sample)",
+    "role": "Mumbai · Kerala Backwaters",
+    "quote": "The private houseboat in Alleppey and tea-estate walk in Munnar were highlights for our parents. Transparent INR billing with zero surprise add-ons.",
+    "rating": 5,
+    "areaSlug": "kerala",
+    "date": "2026-01-19",
+    "sample": true
+  }
 ]

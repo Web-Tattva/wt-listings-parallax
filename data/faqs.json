@@ -1,7 +1,32 @@
 [
-  { "question": "Which areas do you serve?", "answer": "We serve all of Pune and nearby areas. Message us your location and we will confirm availability." },
-  { "question": "How do I book?", "answer": "Call us, send a WhatsApp message or use the contact form. We will confirm a time slot that suits you." },
-  { "question": "How much does it cost?", "answer": "Prices depend on the service. You always get a clear quote before any work starts, with no hidden charges." },
-  { "question": "Which payment methods do you accept?", "answer": "We accept UPI, cards, bank transfer and cash." },
-  { "question": "Can I reschedule?", "answer": "Yes. Let us know at least a few hours in advance and we will find a new slot." }
+  {
+    "question": "Can we customise an itinerary or travel on our own dates?",
+    "answer": "Yes. Every private tour can be tailored to your preferred dates, hotel category, and pace. Small-group departures run on fixed monthly calendars shown on each package.",
+    "category": "Booking"
+  },
+  {
+    "question": "What is included in the quoted INR package price?",
+    "answer": "Each listing clearly separates Inclusions and Exclusions. Typically, accommodation, daily breakfast, private AC transport, driver allowances, and Inner Line Permits (where applicable) are included.",
+    "category": "Pricing"
+  },
+  {
+    "question": "How do Inner Line Permits for Ladakh and Spiti work?",
+    "answer": "Our operations team processes all restricted-area permits in advance once you share a valid government photo ID (Aadhaar, Passport, or Voter ID).",
+    "category": "Permits"
+  },
+  {
+    "question": "What is your cancellation and rescheduling policy?",
+    "answer": "Cancellations made 30+ days before departure receive a full refund minus non-refundable permit or flight fees. Free date rescheduling is available up to 15 days prior.",
+    "category": "Policies"
+  },
+  {
+    "question": "Are your tours suitable for senior citizens and families with children?",
+    "answer": "Our heritage, backwater, and cultural circuits are designed for all age groups with comfortable vehicles and step-free hotel options on request. High-altitude treks include medical checklists.",
+    "category": "Accessibility"
+  },
+  {
+    "question": "How do I book and pay for a tour?",
+    "answer": "Submit an enquiry on any tour page or message us on WhatsApp. Once the itinerary is finalised, you can pay a 25% deposit via UPI, NEFT, or card, with the balance due 14 days before departure.",
+    "category": "Payments"
+  }
 ]

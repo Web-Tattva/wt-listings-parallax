@@ -1,0 +1,22 @@
+[
+  {
+    "icon": "shield-check",
+    "title": "Transparent INR Pricing",
+    "text": "Every package lists GST, permits, monument fees, and inclusions upfront with zero hidden surcharges."
+  },
+  {
+    "icon": "compass",
+    "title": "24×7 On-Trip Concierge",
+    "text": "Dedicated Jaipur operations desk and local route captains reachable by phone or WhatsApp throughout your journey."
+  },
+  {
+    "icon": "award",
+    "title": "Vetted Boutique Stays",
+    "text": "Personally inspected heritage havelis, eco-camps, and houseboats checked for hygiene, safety, and warm hospitality."
+  },
+  {
+    "icon": "users",
+    "title": "Small Groups & Private",
+    "text": "Choose private chauffeur-driven departures or capped small-group circuits of 6 to 12 travellers."
+  }
+]

@@ -1,25 +1,30 @@
-import type { Metadata } from "next";
-
-import { Button, Container, Heading, SmartLink } from "@/components/primitives";
-import { getUi } from "@/lib/data";
-
-export async function generateMetadata(): Promise<Metadata> {
-  const ui = await getUi();
-  return { title: ui.notFound.title, robots: { index: false, follow: true } };
-}
+import { Heading } from "@/components/primitives/heading";
+import { Section } from "@/components/primitives/section";
+import { SmartLink } from "@/components/primitives/smart-link";
+import { Button } from "@/components/ui/button";
+import { getSite } from "@/lib/data";
 
 export default async function NotFound() {
-  const ui = await getUi();
+  const site = await getSite();
+  const { notFound: copy } = site.ui;
+
   return (
-    <Container size="narrow" className="flex flex-col items-center gap-5 py-section text-center">
-      <p className="font-heading text-6xl font-extrabold text-highlight">{ui.notFound.code}</p>
-      <Heading level={1} size="xl">
-        {ui.notFound.title}
+    <Section className="py-20 text-center">
+      <p className="text-xs font-semibold tracking-[0.2em] text-highlight uppercase">
+        {copy.eyebrow}
+      </p>
+      <Heading level={1} size="xl" className="mt-3">
+        {copy.title}
       </Heading>
-      <p className="text-lg text-muted-foreground">{ui.notFound.message}</p>
-      <Button asChild size="lg" className="h-12">
-        <SmartLink href="/">{ui.notFound.cta}</SmartLink>
-      </Button>
-    </Container>
+      <p className="mx-auto mt-3 max-w-md text-base text-muted-foreground">{copy.body}</p>
+      <div className="mt-7 flex flex-wrap justify-center gap-3">
+        <Button asChild>
+          <SmartLink href="/">{copy.homeCta}</SmartLink>
+        </Button>
+        <Button asChild variant="outline">
+          <SmartLink href="/listings">{copy.listingsCta}</SmartLink>
+        </Button>
+      </div>
+    </Section>
   );
 }

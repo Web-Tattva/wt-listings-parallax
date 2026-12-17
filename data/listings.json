@@ -1,0 +1,784 @@
+[
+  {
+    "slug": "royal-rajasthan-heritage-circuit",
+    "title": "Royal Rajasthan Heritage Circuit",
+    "type": "tour",
+    "purpose": "Private Tour",
+    "category": "Heritage & Culture",
+    "status": "featured",
+    "featured": true,
+    "price": 38500,
+    "priceLabel": "₹38,500",
+    "priceUnit": "per person (twin sharing)",
+    "areaSlug": "rajasthan",
+    "locality": "Jaipur · Udaipur · Jaisalmer",
+    "city": "Rajasthan",
+    "geo": { "lat": 26.9124, "lng": 75.7873 },
+    "agentSlug": "raghav-rathore",
+    "summary": "7-day private heritage journey through Jaipur's hill forts, Udaipur's marble lakes, and Jaisalmer's golden Thar dunes.",
+    "description": "Designed for travellers who want Rajasthan's architecture without tourist-bus crowds. Begin in Jaipur's Amber Fort at sunrise, boat across Lake Pichola in Udaipur, and spend an unhurried evening beneath the stars in a boutique Sam Sand Dunes camp.",
+    "images": [
+      {
+        "src": "/images/tour-rajasthan.webp",
+        "alt": "Boat gliding past heritage palace facade on a calm Rajasthan lake",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "/images/tour-udaipur.webp",
+        "alt": "Udaipur City Palace overlooking Lake Pichola at golden hour",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "/images/tour-jaisalmer.webp",
+        "alt": "Camels crossing the golden sand dunes near Jaisalmer",
+        "width": 1200,
+        "height": 800
+      }
+    ],
+    "highlights": [
+      "Private AC Innova Crysta throughout",
+      "3 heritage haveli stays + 1 desert camp",
+      "Sunrise boat ride on Lake Pichola",
+      "Licensed ASI fort guides in Jaipur & Udaipur"
+    ],
+    "specs": [
+      { "label": "Duration", "value": "7 Days / 6 Nights", "icon": "calendar" },
+      { "label": "Group Size", "value": "2–6 Travellers (Private)", "icon": "users" },
+      { "label": "Best Season", "value": "Oct – March", "icon": "sun" },
+      { "label": "Starting Point", "value": "Jaipur Airport / Rail", "icon": "map-pin" }
+    ],
+    "itinerary": [
+      {
+        "day": "Day 1",
+        "title": "Arrival in Jaipur & Old City Walk",
+        "location": "Jaipur",
+        "stay": "Heritage Haveli, Bani Park",
+        "meals": "Welcome Dinner",
+        "description": "Pickup from Jaipur airport/station, check into a restored courtyard haveli, and take an evening heritage walk through Johari Bazaar and Hawa Mahal."
+      },
+      {
+        "day": "Day 2",
+        "title": "Amber Fort, Stepwells & Nahargarh Sunset",
+        "location": "Jaipur",
+        "stay": "Heritage Haveli, Bani Park",
+        "meals": "Breakfast",
+        "description": "Early entry to Amber Fort before crowds arrive, visit Panna Meena ka Kund stepwell, City Palace, and watch sunset from Nahargarh ramparts."
+      },
+      {
+        "day": "Day 3",
+        "title": "Drive to Udaipur via Chittorgarh",
+        "location": "Udaipur",
+        "stay": "Lakefront Boutique Hotel",
+        "meals": "Breakfast",
+        "description": "Scenic highway transfer to the City of Lakes with a guided stop at Chittorgarh Fort's Vijay Stambh."
+      },
+      {
+        "day": "Day 4",
+        "title": "City Palace & Lake Pichola Sunset Boat",
+        "location": "Udaipur",
+        "stay": "Lakefront Boutique Hotel",
+        "meals": "Breakfast",
+        "description": "Explore Udaipur City Palace museum, Jagdish Temple, and enjoy a shared/private sunset cruise past Jag Mandir."
+      },
+      {
+        "day": "Day 5",
+        "title": "Jaisalmer Golden Fort & Haveli Trail",
+        "location": "Jaisalmer",
+        "stay": "Sandstone Fort Haveli",
+        "meals": "Breakfast",
+        "description": "Fly or drive onward to Jaisalmer; explore Patwon ki Haveli and the living Sonar Quila fort lanes."
+      },
+      {
+        "day": "Day 6",
+        "title": "Thar Desert Camel Safari & Starlight Camp",
+        "location": "Sam / Khuri Dunes",
+        "stay": "Luxury Desert Tented Camp",
+        "meals": "Breakfast & Folk Dinner",
+        "description": "Afternoon desert drive to quiet dunes away from main crowds, sunset camel ride, Manganiyar folk music, and Rajasthani thali dinner."
+      },
+      {
+        "day": "Day 7",
+        "title": "Departure Transfer",
+        "location": "Jaisalmer / Jodhpur",
+        "meals": "Breakfast",
+        "description": "Relaxed morning breakfast followed by airport or railway station drop-off."
+      }
+    ],
+    "inclusions": [
+      "6 nights accommodation on twin-sharing basis",
+      "Daily breakfast + 2 curated dinners",
+      "Private AC vehicle with fuel, tolls & driver allowance",
+      "Guided fort walks in Jaipur & Jaisalmer"
+    ],
+    "exclusions": [
+      "Domestic flights or train tickets",
+      "Monument camera fees & personal expenses",
+      "5% GST as applicable"
+    ],
+    "postedDate": "2026-09-10",
+    "seo": {
+      "title": "Royal Rajasthan Heritage Circuit (7D/6N) — ₹38,500",
+      "description": "Private 7-day Rajasthan tour covering Jaipur, Udaipur, and Jaisalmer with heritage havelis and desert camp."
+    }
+  },
+  {
+    "slug": "spiti-valley-overland-expedition",
+    "title": "Spiti Valley Overland Expedition",
+    "type": "tour",
+    "purpose": "Small Group",
+    "category": "Mountain Overland",
+    "status": "featured",
+    "featured": true,
+    "price": 36800,
+    "priceLabel": "₹36,800",
+    "priceUnit": "per person (max 10)",
+    "areaSlug": "himalayas",
+    "locality": "Shimla · Sangla · Kaza · Chandratal",
+    "city": "Himachal Pradesh",
+    "geo": { "lat": 32.2266, "lng": 78.0349 },
+    "agentSlug": "tashi-namgyal",
+    "summary": "8-day acclimatisation-first trans-Himalayan circuit from Shimla to Kaza, Key Monastery, Hikkim, and Chandratal Lake.",
+    "description": "Built around gradual altitude gain via Kinnaur so your body adapts naturally before crossing 4,500m passes. Travel in 4x4 SUVs with oxygen cylinders, experienced mountain captains, and warm homestay hosts.",
+    "images": [
+      {
+        "src": "/images/tour-spiti.webp",
+        "alt": "High-altitude mountain trail through Spiti Valley",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "src": "/images/tour-ladakh.webp",
+        "alt": "Barren Himalayan ridges and high mountain valley under clear skies",
+        "width": 1200,
+        "height": 675
+      },
+      {
+        "src": "/images/parallax-peaks.webp",
+        "alt": "Snow-capped Himalayan peaks rising above alpine clouds",
+        "width": 1400,
+        "height": 933
+      }
+    ],
+    "highlights": [
+      "Gradual Kinnaur-to-Kaza acclimatisation",
+      "4x4 Innova / Scorpio with oxygen & oximeter",
+      "Key Monastery, Komic & Hikkim post office",
+      "Chandratal glacial lake camp night"
+    ],
+    "specs": [
+      { "label": "Duration", "value": "8 Days / 7 Nights", "icon": "calendar" },
+      { "label": "Group Size", "value": "6–10 Travellers", "icon": "users" },
+      { "label": "Max Altitude", "value": "4,551 m (Kunzum)", "icon": "mountain" },
+      { "label": "Best Season", "value": "June – Sept", "icon": "sun" }
+    ],
+    "itinerary": [
+      {
+        "day": "Day 1",
+        "title": "Shimla to Sangla Valley",
+        "location": "Sangla (2,680 m)",
+        "stay": "Riverside Cedar Lodge",
+        "meals": "Dinner",
+        "description": "Morning departure from Shimla along the Sutlej gorge into Baspa Valley."
+      },
+      {
+        "day": "Day 2",
+        "title": "Chitkul Last Village & Kalpa",
+        "location": "Kalpa (2,960 m)",
+        "stay": "Apple Orchard Retreat",
+        "meals": "Breakfast & Dinner",
+        "description": "Walk along the Baspa river in Chitkul before ascending to Kalpa for views of Kinner Kailash."
+      },
+      {
+        "day": "Day 3",
+        "title": "Nako Lake & Tabo Monastery",
+        "location": "Tabo (3,280 m)",
+        "stay": "Spiti Eco-Homestay",
+        "meals": "Breakfast & Dinner",
+        "description": "Cross the confluence at Khab into the Spiti river valley; visit 1,000-year-old Tabo mud-brick murals."
+      },
+      {
+        "day": "Day 4",
+        "title": "Dhankar Cliff Monastery to Kaza",
+        "location": "Kaza (3,650 m)",
+        "stay": "Boutique Mountain Inn",
+        "meals": "Breakfast & Dinner",
+        "description": "Visit Dhankar Monastery perched above the Spiti–Pin confluence and settle into Kaza."
+      },
+      {
+        "day": "Day 5",
+        "title": "Key Monastery, Kibber & Langza",
+        "location": "Kaza Circuit",
+        "stay": "Boutique Mountain Inn",
+        "meals": "Breakfast & Dinner",
+        "description": "Explore Key Gompa, spot Himalayan ibex around Kibber, and mail postcards from Hikkim."
+      },
+      {
+        "day": "Day 6",
+        "title": "Kunzum Pass to Chandratal Lake",
+        "location": "Chandratal (4,250 m)",
+        "stay": "Alpine Dome Camp",
+        "meals": "Breakfast & Dinner",
+        "description": "Cross Kunzum La (4,551 m) and walk the crescent shore of Chandratal Lake at dusk."
+      },
+      {
+        "day": "Day 7",
+        "title": "Atal Tunnel to Manali",
+        "location": "Manali (2,050 m)",
+        "stay": "Pinewood Boutique Stay",
+        "meals": "Breakfast",
+        "description": "Drive along the Chandra river through Atal Tunnel into Old Manali for a celebratory evening."
+      },
+      {
+        "day": "Day 8",
+        "title": "Manali Departure",
+        "location": "Manali / Bhuntar",
+        "meals": "Breakfast",
+        "description": "Check out after breakfast; transfers to Bhuntar airport or Volvo bus stand."
+      }
+    ],
+    "inclusions": [
+      "7 nights stays (hotels, homestays & Chandratal camp)",
+      "Daily breakfast & dinner",
+      "4x4 mountain SUVs, permits & medical kit",
+      "Certified Spiti expedition leader"
+    ],
+    "exclusions": [
+      "Lunches, monastery entry fees & personal gear",
+      "Travel/rescue insurance (recommended)",
+      "5% GST"
+    ],
+    "postedDate": "2026-09-05",
+    "seo": {
+      "title": "Spiti Valley Overland Expedition (8D/7N) — ₹36,800",
+      "description": "Small-group 8-day Spiti Valley tour from Shimla to Manali with Key Monastery and Chandratal."
+    }
+  },
+  {
+    "slug": "kerala-backwaters-tea-hills-retreat",
+    "title": "Kerala Backwaters & Tea Hills Retreat",
+    "type": "tour",
+    "purpose": "Private Tour",
+    "category": "Nature & Slow Travel",
+    "status": "featured",
+    "featured": true,
+    "price": 24900,
+    "priceLabel": "₹24,900",
+    "priceUnit": "per person (twin sharing)",
+    "areaSlug": "kerala",
+    "locality": "Fort Kochi · Munnar · Alleppey",
+    "city": "Kerala",
+    "geo": { "lat": 9.4981, "lng": 76.3388 },
+    "agentSlug": "meera-nair",
+    "summary": "5-day slow journey blending colonial Fort Kochi, misty Munnar cardamom hills, and an overnight private Alleppey houseboat.",
+    "description": "Wake to spice-scented mist in Munnar's high-range tea gardens, watch traditional Kathakali artists prepare backstage in Kochi, and drift down palm-lined canals on your own staffed ketuvallam houseboat.",
+    "images": [
+      {
+        "src": "/images/tour-kerala.webp",
+        "alt": "Traditional wooden houseboat cruising Kerala backwaters framed by palms",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "src": "/images/tour-kerala-sunset.webp",
+        "alt": "Golden sunset reflection over calm backwater lagoon",
+        "width": 1200,
+        "height": 844
+      }
+    ],
+    "highlights": [
+      "Private 1-bedroom upper-deck houseboat",
+      "Guided tea-estate & spice plantation walk",
+      "Fort Kochi heritage & Chinese fishing nets",
+      "Freshly cooked Kerala Sadhya onboard"
+    ],
+    "specs": [
+      { "label": "Duration", "value": "5 Days / 4 Nights", "icon": "calendar" },
+      { "label": "Group Size", "value": "2–4 Travellers (Private)", "icon": "users" },
+      { "label": "Best Season", "value": "Sept – March", "icon": "sun" },
+      { "label": "Starting Point", "value": "Kochi Airport (COK)", "icon": "map-pin" }
+    ],
+    "itinerary": [
+      {
+        "day": "Day 1",
+        "title": "Fort Kochi Heritage & Sunset Nets",
+        "location": "Fort Kochi",
+        "stay": "Colonial Courtyard Stay",
+        "meals": "Breakfast next morning",
+        "description": "Airport pickup and transfer to Fort Kochi; stroll Jew Town, Mattancherry Palace, and attend an evening Kathakali performance."
+      },
+      {
+        "day": "Day 2",
+        "title": "Drive to Munnar Cloud Forests",
+        "location": "Munnar",
+        "stay": "Tea Estate Bungalow",
+        "meals": "Breakfast",
+        "description": "Ascend past Cheeyappara waterfalls into Munnar's emerald tea slopes; evening spice-garden walk."
+      },
+      {
+        "day": "Day 3",
+        "title": "Eravikulam Shola & Tea Museum",
+        "location": "Munnar",
+        "stay": "Tea Estate Bungalow",
+        "meals": "Breakfast",
+        "description": "Morning wildlife trail in Eravikulam National Park followed by a curated tea-tasting session."
+      },
+      {
+        "day": "Day 4",
+        "title": "Alleppey Private Houseboat Cruise",
+        "location": "Alleppey",
+        "stay": "Private Ketuvallam Houseboat",
+        "meals": "Lunch, Tea & Dinner",
+        "description": "Board your private houseboat at noon; cruise Vembanad canals with freshly prepared karimeen fry and evening village walk."
+      },
+      {
+        "day": "Day 5",
+        "title": "Disembark & Kochi Departure",
+        "location": "Kochi",
+        "meals": "Breakfast",
+        "description": "Morning cruise back to the jetty after breakfast and private transfer to Kochi airport."
+      }
+    ],
+    "inclusions": [
+      "3 nights boutique hotels + 1 night private houseboat",
+      "All meals on houseboat + daily hotel breakfast",
+      "Private AC sedan/SUV throughout",
+      "Kathakali show tickets"
+    ],
+    "exclusions": [
+      "Flights to/from Kochi",
+      "National park entry tickets",
+      "5% GST"
+    ],
+    "postedDate": "2026-08-28",
+    "seo": {
+      "title": "Kerala Backwaters & Tea Hills Retreat (5D/4N) — ₹24,900",
+      "description": "Private 5-day Kerala tour covering Fort Kochi, Munnar tea hills, and an overnight Alleppey houseboat."
+    }
+  },
+  {
+    "slug": "varanasi-sarnath-dawn-trail",
+    "title": "Varanasi & Sarnath Dawn Trail",
+    "type": "tour",
+    "purpose": "Guided Walk",
+    "category": "Spiritual & Culinary",
+    "status": "new",
+    "featured": true,
+    "price": 18500,
+    "priceLabel": "₹18,500",
+    "priceUnit": "per person (twin sharing)",
+    "areaSlug": "varanasi",
+    "locality": "Assi Ghat · Dashashwamedh · Sarnath",
+    "city": "Varanasi",
+    "geo": { "lat": 25.3176, "lng": 82.9739 },
+    "agentSlug": "raghav-rathore",
+    "summary": "4-day immersive cultural trail with private sunrise rowboats on the Ganga, Banarasi weaver studios, and Sarnath ruins.",
+    "description": "Experience Kashi beyond the surface: glide past 84 ghats at first light, taste heritage kachori-jalebi in hidden galis, and meet master silk weavers keeping centuries-old brocade looms alive.",
+    "images": [
+      {
+        "src": "/images/tour-varanasi.webp",
+        "alt": "Wooden rowboats moored along the historic ghats of Varanasi",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "src": "/images/guide-ghats.webp",
+        "alt": "Calm morning river scene with traditional wooden boats",
+        "width": 800,
+        "height": 800
+      }
+    ],
+    "highlights": [
+      "Private sunrise rowboat along 84 ghats",
+      "Reserved terrace view for Ganga Aarti",
+      "Banarasi handloom weaver studio visit",
+      "Guided Buddhist heritage walk in Sarnath"
+    ],
+    "specs": [
+      { "label": "Duration", "value": "4 Days / 3 Nights", "icon": "calendar" },
+      { "label": "Group Size", "value": "2–8 Travellers", "icon": "users" },
+      { "label": "Best Season", "value": "Oct – March", "icon": "sun" },
+      { "label": "Starting Point", "value": "Varanasi Airport (VNS)", "icon": "map-pin" }
+    ],
+    "itinerary": [
+      {
+        "day": "Day 1",
+        "title": "Arrival & Evening Ganga Aarti",
+        "location": "Dashashwamedh Ghat",
+        "stay": "Riverside Heritage Stay",
+        "meals": "Welcome Chai & Snacks",
+        "description": "Check into your heritage ghat-side stay and witness the evening Ganga Aarti from a reserved riverside boat."
+      },
+      {
+        "day": "Day 2",
+        "title": "Subah-e-Banaras Boat & Old City Food Walk",
+        "location": "Assi to Manikarnika",
+        "stay": "Riverside Heritage Stay",
+        "meals": "Breakfast & Street Food Trail",
+        "description": "5:30 AM rowboat ride across the waking ghats followed by a guided breakfast walk through Vishwanath Gali."
+      },
+      {
+        "day": "Day 3",
+        "title": "Sarnath Stupa & Weaver Workshops",
+        "location": "Sarnath & Madanpura",
+        "stay": "Riverside Heritage Stay",
+        "meals": "Breakfast",
+        "description": "Morning excursion to Sarnath's Dhamek Stupa and museum; afternoon visit to family-run Banarasi silk looms."
+      },
+      {
+        "day": "Day 4",
+        "title": "Morning Ghat Stroll & Departure",
+        "location": "Varanasi",
+        "meals": "Breakfast",
+        "description": "Quiet morning tea overlooking the river before airport or railway station transfer."
+      }
+    ],
+    "inclusions": [
+      "3 nights heritage riverside stay",
+      "Daily breakfast + guided food walk",
+      "Private sunrise & sunset boat rides",
+      "AC airport transfers & local storyteller"
+    ],
+    "exclusions": [
+      "Flights or rail tickets",
+      "Tips & personal shopping",
+      "5% GST"
+    ],
+    "postedDate": "2026-09-18",
+    "seo": {
+      "title": "Varanasi & Sarnath Dawn Trail (4D/3N) — ₹18,500",
+      "description": "4-day curated Varanasi tour with sunrise Ganga boat ride, food walk, and Sarnath excursion."
+    }
+  },
+  {
+    "slug": "kashmir-alpine-lakes-meadows",
+    "title": "Kashmir Alpine Lakes & Meadows",
+    "type": "tour",
+    "purpose": "Small Group",
+    "category": "Alpine & Trekking",
+    "status": "available",
+    "featured": true,
+    "price": 32900,
+    "priceLabel": "₹32,900",
+    "priceUnit": "per person (twin sharing)",
+    "areaSlug": "kashmir",
+    "locality": "Srinagar · Sonamarg · Pahalgam",
+    "city": "Jammu & Kashmir",
+    "geo": { "lat": 34.0837, "lng": 74.7973 },
+    "agentSlug": "tashi-namgyal",
+    "summary": "6-day valley & meadow circuit combining Dal Lake cedar houseboats, Sonamarg glacier day-hikes, and Pahalgam pine trails.",
+    "description": "A balanced blend of Kashmiri hospitality and light alpine day-hikes. Stay in restored Nigeen/Dal Lake cedar houseboats, walk the Aru and Betaab valleys, and dine on slow-cooked Wazwan.",
+    "images": [
+      {
+        "src": "/images/tour-kashmir.webp",
+        "alt": "Pine-forested Kashmir mountain slopes and alpine valley",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "src": "/images/guide-trail.webp",
+        "alt": "Trail walker traversing green alpine ridge in Kashmir",
+        "width": 800,
+        "height": 800
+      }
+    ],
+    "highlights": [
+      "Boutique cedar houseboat on Nigeen Lake",
+      "Guided day-hike to Thajiwas Glacier",
+      "Pahalgam Aru Valley pine-forest picnic",
+      "Traditional Kashmiri Wazwan tasting"
+    ],
+    "specs": [
+      { "label": "Duration", "value": "6 Days / 5 Nights", "icon": "calendar" },
+      { "label": "Group Size", "value": "4–10 Travellers", "icon": "users" },
+      { "label": "Best Season", "value": "April – Oct", "icon": "sun" },
+      { "label": "Starting Point", "value": "Srinagar Airport (SXR)", "icon": "map-pin" }
+    ],
+    "itinerary": [
+      {
+        "day": "Day 1",
+        "title": "Srinagar Arrival & Shikara Sunset",
+        "location": "Nigeen Lake",
+        "stay": "Deluxe Cedar Houseboat",
+        "meals": "Kahwa & Dinner",
+        "description": "Welcome with saffron kahwa onboard your houseboat followed by a serene sunset shikara glide."
+      },
+      {
+        "day": "Day 2",
+        "title": "Mughal Gardens & Old Srinagar Craft Trail",
+        "location": "Srinagar",
+        "stay": "Boutique Valley Hotel",
+        "meals": "Breakfast",
+        "description": "Visit Nishat Bagh, Shalimar Bagh, and a papier-mâché artisan workshop in the old town."
+      },
+      {
+        "day": "Day 3",
+        "title": "Sonamarg Meadow & Thajiwas Hike",
+        "location": "Sonamarg",
+        "stay": "Boutique Valley Hotel",
+        "meals": "Breakfast & Dinner",
+        "description": "Full-day excursion to the Golden Meadow with an easy guided walk toward Thajiwas glacier."
+      },
+      {
+        "day": "Day 4",
+        "title": "Pampore Saffron Fields to Pahalgam",
+        "location": "Pahalgam",
+        "stay": "Lidder Riverside Lodge",
+        "meals": "Breakfast & Dinner",
+        "description": "Drive past Pampore's saffron terraces and Avantipura ruins into Lidder Valley."
+      },
+      {
+        "day": "Day 5",
+        "title": "Aru Valley & Baisaran Pine Walk",
+        "location": "Pahalgam",
+        "stay": "Lidder Riverside Lodge",
+        "meals": "Breakfast & Dinner",
+        "description": "Unhurried forest walks across Aru and Betaab valleys with a riverside lunch stop."
+      },
+      {
+        "day": "Day 6",
+        "title": "Return to Srinagar Airport",
+        "location": "Srinagar",
+        "meals": "Breakfast",
+        "description": "Morning drive back to Srinagar airport for onward flights."
+      }
+    ],
+    "inclusions": [
+      "1 night houseboat + 4 nights boutique lodges",
+      "Daily breakfast & 4 dinners",
+      "Private Innova / Tempo Traveller transfers",
+      "1-hour private shikara ride"
+    ],
+    "exclusions": [
+      "Airfare & pony/gondola tickets",
+      "Lunches & personal expenses",
+      "5% GST"
+    ],
+    "postedDate": "2026-08-19",
+    "seo": {
+      "title": "Kashmir Alpine Lakes & Meadows (6D/5N) — ₹32,900",
+      "description": "6-day Kashmir tour covering Srinagar houseboats, Sonamarg meadows, and Pahalgam valleys."
+    }
+  },
+  {
+    "slug": "hampi-badami-deccan-heritage",
+    "title": "Hampi & Badami Deccan Heritage",
+    "type": "tour",
+    "purpose": "Private Tour",
+    "category": "Heritage & Architecture",
+    "status": "featured",
+    "featured": true,
+    "price": 26500,
+    "priceLabel": "₹26,500",
+    "priceUnit": "per person (twin sharing)",
+    "areaSlug": "deccan-northeast",
+    "locality": "Hampi · Aihole · Pattadakal · Badami",
+    "city": "Karnataka",
+    "geo": { "lat": 15.335, "lng": 76.46 },
+    "agentSlug": "meera-nair",
+    "summary": "5-day architectural expedition across Vijayanagara's boulder-strewn Hampi ruins and the Chalukyan cave temples of Badami.",
+    "description": "Walk through 14th-century stone bazaars, watch sunset over the Tungabhadra boulders from Matanga Hill, and trace early Indian temple evolution across Aihole and Pattadakal.",
+    "images": [
+      {
+        "src": "/images/tour-hampi.webp",
+        "alt": "Ancient carved stone mandapa structures in Hampi",
+        "width": 1200,
+        "height": 825
+      },
+      {
+        "src": "/images/tour-meghalaya.webp",
+        "alt": "Lush forested canyon and cascading waterfall",
+        "width": 1200,
+        "height": 900
+      }
+    ],
+    "highlights": [
+      "Historian-led Vittala & Royal Enclosure walks",
+      "Coracle ride on the Tungabhadra River",
+      "UNESCO Pattadakal & Badami rock-cut caves",
+      "Boutique boulder-resort stay"
+    ],
+    "specs": [
+      { "label": "Duration", "value": "5 Days / 4 Nights", "icon": "calendar" },
+      { "label": "Group Size", "value": "2–6 Travellers (Private)", "icon": "users" },
+      { "label": "Best Season", "value": "Oct – Feb", "icon": "sun" },
+      { "label": "Starting Point", "value": "Hubballi / Hospet", "icon": "map-pin" }
+    ],
+    "itinerary": [
+      {
+        "day": "Day 1",
+        "title": "Arrival in Hampi & Hemakuta Sunset",
+        "location": "Hampi",
+        "stay": "Heritage Boulder Resort",
+        "meals": "Dinner",
+        "description": "Pickup from Hubballi airport or Hospet station; evening climb up Hemakuta Hill overlooking Virupaksha Temple."
+      },
+      {
+        "day": "Day 2",
+        "title": "Vittala Stone Chariot & Tungabhadra Coracle",
+        "location": "Hampi Sacred Centre",
+        "stay": "Heritage Boulder Resort",
+        "meals": "Breakfast",
+        "description": "Full-day guided exploration of Vittala Temple's musical pillars, Queen's Bath, Lotus Mahal, and a coracle crossing."
+      },
+      {
+        "day": "Day 3",
+        "title": "Anegundi Village & Matanga Sunrise",
+        "location": "Hampi North Bank",
+        "stay": "Heritage Boulder Resort",
+        "meals": "Breakfast",
+        "description": "Dawn hike up Matanga Hill followed by banana-fibre craft workshops in Anegundi."
+      },
+      {
+        "day": "Day 4",
+        "title": "Pattadakal, Aihole & Badami Caves",
+        "location": "Badami",
+        "stay": "Badami Heritage Stay",
+        "meals": "Breakfast & Dinner",
+        "description": "Day trip through the Chalukyan cradle of temple architecture culminating at Agastya Lake's sandstone caves."
+      },
+      {
+        "day": "Day 5",
+        "title": "Departure via Hubballi",
+        "location": "Hubballi",
+        "meals": "Breakfast",
+        "description": "Leisurely morning before transfer to Hubballi airport for onward flights."
+      }
+    ],
+    "inclusions": [
+      "4 nights boutique heritage stays",
+      "Daily breakfast + 2 dinners",
+      "Private AC vehicle & specialist heritage guide",
+      "Coracle ride & monument entry fees"
+    ],
+    "exclusions": [
+      "Flights or train tickets",
+      "Lunches & personal expenses",
+      "5% GST"
+    ],
+    "postedDate": "2026-08-10",
+    "seo": {
+      "title": "Hampi & Badami Deccan Heritage (5D/4N) — ₹26,500",
+      "description": "5-day heritage tour of Hampi, Pattadakal, Aihole, and Badami cave temples."
+    }
+  },
+  {
+    "slug": "ladakh-pangong-nubra-circuit",
+    "title": "Ladakh, Nubra & Pangong Circuit",
+    "type": "tour",
+    "purpose": "Small Group",
+    "category": "Mountain Overland",
+    "status": "new",
+    "featured": false,
+    "price": 42500,
+    "priceLabel": "₹42,500",
+    "priceUnit": "per person (twin sharing)",
+    "areaSlug": "himalayas",
+    "locality": "Leh · Nubra Valley · Pangong Tso",
+    "city": "Ladakh",
+    "geo": { "lat": 34.1526, "lng": 77.5771 },
+    "agentSlug": "tashi-namgyal",
+    "summary": "7-day high-altitude Ladakhi circuit across Khardung La, Hunder sand dunes, and turquoise Pangong Tso.",
+    "description": "Includes 48 hours of dedicated Leh acclimatisation before crossing Khardung La into Nubra Valley and taking the Shyok river route to Pangong Tso.",
+    "images": [
+      {
+        "src": "/images/tour-ladakh.webp",
+        "alt": "High Himalayan mountain valley in Ladakh",
+        "width": 1200,
+        "height": 675
+      },
+      {
+        "src": "/images/parallax-peaks.webp",
+        "alt": "Snow peaks above Ladakh mountain pass",
+        "width": 1400,
+        "height": 933
+      }
+    ],
+    "highlights": [
+      "48-hour Leh acclimatisation protocol",
+      "Nubra Valley Bactrian camel dunes",
+      "Shyok river route to Pangong Tso",
+      "Thiksey & Hemis monastery visits"
+    ],
+    "specs": [
+      { "label": "Duration", "value": "7 Days / 6 Nights", "icon": "calendar" },
+      { "label": "Group Size", "value": "6–12 Travellers", "icon": "users" },
+      { "label": "Best Season", "value": "May – Sept", "icon": "sun" },
+      { "label": "Starting Point", "value": "Leh Airport (IXL)", "icon": "map-pin" }
+    ],
+    "itinerary": [
+      {
+        "day": "Day 1",
+        "title": "Leh Arrival & Complete Rest",
+        "location": "Leh (3,500 m)",
+        "stay": "Ladakhi Garden Hotel",
+        "meals": "Dinner",
+        "description": "Airport pickup and mandatory hydration/rest day for smooth acclimatisation."
+      },
+      {
+        "day": "Day 2",
+        "title": "Sham Valley & Sangam Confluence",
+        "location": "Alchi & Leh",
+        "stay": "Ladakhi Garden Hotel",
+        "meals": "Breakfast & Dinner",
+        "description": "Gentle excursion to Hall of Fame, Magnetic Hill, and Indus–Zanskar confluence."
+      },
+      {
+        "day": "Day 3",
+        "title": "Khardung La to Nubra Valley",
+        "location": "Hunder (3,050 m)",
+        "stay": "Apricot Orchard Camp",
+        "meals": "Breakfast & Dinner",
+        "description": "Cross Khardung La into Nubra Valley; visit Diskit Monastery and Hunder silver dunes."
+      },
+      {
+        "day": "Day 4",
+        "title": "Turtuk Balti Border Village",
+        "location": "Turtuk",
+        "stay": "Apricot Orchard Camp",
+        "meals": "Breakfast & Dinner",
+        "description": "Scenic drive along the Shyok river to Turtuk's apricot orchards and Balti museum."
+      },
+      {
+        "day": "Day 5",
+        "title": "Shyok Route to Pangong Tso",
+        "location": "Pangong (4,225 m)",
+        "stay": "Lakeside Wooden Cottages",
+        "meals": "Breakfast & Dinner",
+        "description": "Arrive at Pangong Tso by afternoon to watch shifting cobalt and turquoise hues."
+      },
+      {
+        "day": "Day 6",
+        "title": "Chang La Pass & Thiksey to Leh",
+        "location": "Leh",
+        "stay": "Ladakhi Garden Hotel",
+        "meals": "Breakfast & Dinner",
+        "description": "Sunrise by Pangong Lake, then return over Chang La with a stop at Thiksey Monastery."
+      },
+      {
+        "day": "Day 7",
+        "title": "Leh Airport Departure",
+        "location": "Leh",
+        "meals": "Breakfast",
+        "description": "Early morning transfer to Kushok Bakula Rimpochee Airport."
+      }
+    ],
+    "inclusions": [
+      "6 nights hotels & camps",
+      "Daily breakfast & dinner",
+      "Inner Line Permits & Leh oxygen support",
+      "Local Ladakhi SUVs & driver"
+    ],
+    "exclusions": [
+      "Flights to/from Leh",
+      "Lunches & monastery tickets",
+      "5% GST"
+    ],
+    "postedDate": "2026-09-20",
+    "seo": {
+      "title": "Ladakh, Nubra & Pangong Circuit (7D/6N) — ₹42,500",
+      "description": "7-day Ladakh expedition covering Leh, Khardung La, Nubra Valley, Turtuk, and Pangong Tso."
+    }
+  }
+]

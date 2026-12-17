@@ -1,0 +1,65 @@
+[
+  {
+    "slug": "rajasthan",
+    "name": "Rajasthan Heritage",
+    "zone": "West India",
+    "pincode": "302001",
+    "summary": "Hill forts, stepwells, desert dunes, and heritage haveli circuits across Jaipur, Udaipur, Jodhpur, and Jaisalmer.",
+    "branchAddress": "24 Mirza Ismail Road, Panch Batti, Jaipur 302001",
+    "geo": { "lat": 26.9124, "lng": 75.7873 },
+    "avgPriceLabel": "From ₹24,500",
+    "highlights": ["Private AC Innova Crysta", "Heritage haveli stays", "Licensed ASI storytellers"]
+  },
+  {
+    "slug": "himalayas",
+    "name": "Ladakh & Spiti",
+    "zone": "Trans-Himalaya",
+    "pincode": "194101",
+    "summary": "High-altitude passes, centuries-old gompas, and glacial lakes across Leh, Nubra, Pangong, and Spiti Valley.",
+    "branchAddress": "Fort Road, Leh 194101 (Seasonal Desk: May–Oct)",
+    "geo": { "lat": 34.1526, "lng": 77.5771 },
+    "avgPriceLabel": "From ₹36,800",
+    "highlights": ["Acclimatisation-first pacing", "Oxygen-equipped 4x4 SUVs", "Inner Line Permits included"]
+  },
+  {
+    "slug": "kerala",
+    "name": "Kerala Backwaters",
+    "zone": "South India",
+    "pincode": "688001",
+    "summary": "Private ketuvallam houseboats, misty Munnar tea estates, and spice-route homestays from Kochi to Alleppey.",
+    "branchAddress": "Princess Street, Fort Kochi, Kochi 682001",
+    "geo": { "lat": 9.4981, "lng": 76.3388 },
+    "avgPriceLabel": "From ₹22,900",
+    "highlights": ["Private upper-deck houseboat", "Kathakali & Kalaripayattu evenings", "Plantation naturalist walks"]
+  },
+  {
+    "slug": "kashmir",
+    "name": "Kashmir & Alpine",
+    "zone": "North India",
+    "pincode": "190001",
+    "summary": "Saffron valleys, cedar houseboats on Dal Lake, Gulmarg meadows, and guided alpine lake treks.",
+    "geo": { "lat": 34.0837, "lng": 74.7973 },
+    "avgPriceLabel": "From ₹28,500",
+    "highlights": ["Boutique Dal Lake houseboats", "Certified alpine trek leaders", "Private shikara sunrise"]
+  },
+  {
+    "slug": "varanasi",
+    "name": "Varanasi & Heartland",
+    "zone": "Gangetic Plains",
+    "pincode": "221001",
+    "summary": "Dawn boat rides along ancient ghats, Sarnath heritage walks, and curated culinary trails.",
+    "geo": { "lat": 25.3176, "lng": 82.9739 },
+    "avgPriceLabel": "From ₹18,500",
+    "highlights": ["Private sunrise rowboat", "Evening Ganga Aarti seating", "Banarasi weaver studio visit"]
+  },
+  {
+    "slug": "deccan-northeast",
+    "name": "Deccan & Northeast",
+    "zone": "Heritage & Nature",
+    "pincode": "583239",
+    "summary": "Boulder-strewn Vijayanagara ruins in Hampi and living root bridges across Meghalaya's cloud forests.",
+    "geo": { "lat": 15.335, "lng": 76.46 },
+    "avgPriceLabel": "From ₹26,000",
+    "highlights": ["Small-group departures (max 10)", "Local Khasi & Kannada guides", "Boutique eco-lodges"]
+  }
+]

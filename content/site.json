@@ -1,94 +1,91 @@
 {
-  "url": "https://example.com",
+  "url": "https://aravallitrails.example",
   "locale": "en-IN",
   "business": {
-    "name": "Sample Business",
-    "legalName": "Sample Business Private Limited",
-    "tagline": "Reliable local service, done right.",
-    "description": "Sample Business is a trusted local service provider in Pune. We help families and businesses with friendly, on-time and fairly priced service.",
-    "category": "general",
-    "foundedYear": 2015,
-    "priceRange": "₹₹"
+    "name": "Aravalli Trails & Expeditions",
+    "legalName": "Aravalli Trails & Expeditions Pvt. Ltd. (Demo)",
+    "tagline": "Scroll through India's landscapes. Step into curated journeys.",
+    "description": "Jaipur-based tour operator crafting small-group and private heritage, Himalayan, and backwater journeys across India with transparent INR pricing.",
+    "category": "travel-agency",
+    "foundedYear": 2012,
+    "priceRange": "₹18,500 – ₹45,000"
   },
   "contact": {
-    "phone": "+91 98765 43210",
-    "whatsapp": "919876543210",
-    "whatsappMessage": "Hi {name}, I found you on your website and would like to know more.",
-    "email": "hello@example.com",
+    "phone": "+91 141 555 0192",
+    "whatsapp": "911415550192",
+    "whatsappMessage": "Namaste! I would like to enquire about a tour itinerary with Aravalli Trails.",
+    "email": "hello@aravallitrails.example",
     "address": {
-      "street": "Office 101, Sample Plaza, FC Road",
-      "locality": "Shivajinagar",
-      "city": "Pune",
-      "region": "Maharashtra",
-      "postalCode": "411005",
+      "street": "24 Mirza Ismail Road",
+      "locality": "Panch Batti",
+      "city": "Jaipur",
+      "region": "Rajasthan",
+      "postalCode": "302001",
       "country": "India",
       "countryCode": "IN"
     },
-    "geo": {
-      "lat": 18.5308,
-      "lng": 73.8475
-    },
+    "geo": { "lat": 26.9124, "lng": 75.7873 },
     "hours": [
-      { "days": ["Mo", "Tu", "We", "Th", "Fr"], "opens": "09:30", "closes": "19:00" },
-      { "days": ["Sa"], "opens": "10:00", "closes": "16:00" }
+      { "days": ["Mo", "Tu", "We", "Th", "Fr", "Sa"], "opens": "09:30", "closes": "19:00" }
     ],
-    "hoursNote": "Closed on Sundays and public holidays."
+    "hoursNote": "24×7 emergency operations desk for active departures."
   },
   "social": [
-    { "platform": "facebook", "url": "https://www.facebook.com/", "label": "Facebook" },
-    { "platform": "instagram", "url": "https://www.instagram.com/", "label": "Instagram" },
-    { "platform": "youtube", "url": "https://www.youtube.com/", "label": "YouTube" },
-    { "platform": "linkedin", "url": "https://www.linkedin.com/", "label": "LinkedIn" }
+    { "platform": "instagram", "url": "https://instagram.com/aravallitrails", "label": "Instagram" },
+    { "platform": "youtube", "url": "https://youtube.com/@aravallitrails", "label": "YouTube" }
   ],
-  "youtube": {
-    "channelUrl": "https://www.youtube.com/",
-    "featuredVideoId": "aqz-KE-bpKQ",
-    "featuredVideoTitle": "A short look at how we work"
-  },
+  "youtube": {},
   "nav": {
     "main": [
-      { "label": "Home", "href": "/" },
+      { "label": "Tours", "href": "/listings" },
+      { "label": "Compare", "href": "/compare" },
+      { "label": "Guides", "href": "/agents" },
       { "label": "About", "href": "/about" },
-      { "label": "Services", "href": "/services" },
-      { "label": "Gallery", "href": "/gallery" },
-      { "label": "FAQ", "href": "/faq" },
-      { "label": "Contact", "href": "/contact" }
+      { "label": "FAQ", "href": "/faq" }
     ],
-    "cta": { "label": "Book a visit", "href": "/contact" }
+    "cta": { "label": "Plan a Trip", "href": "/contact" }
   },
   "footer": {
-    "about": "Friendly, reliable local service in Pune since 2015. Call or WhatsApp us any working day.",
+    "about": "Jaipur-based tour operator designing slow, logistics-backed Indian journeys across Rajasthan, the Himalayas, Kerala, and the Deccan.",
     "columns": [
       {
         "title": "Explore",
         "links": [
-          { "label": "About us", "href": "/about" },
-          { "label": "Services", "href": "/services" },
-          { "label": "Gallery", "href": "/gallery" },
-          { "label": "FAQ", "href": "/faq" },
-          { "label": "Contact", "href": "/contact" }
+          { "label": "All Tour Packages", "href": "/listings" },
+          { "label": "Compare Itineraries", "href": "/compare" },
+          { "label": "Regional Guides", "href": "/agents" }
+        ]
+      },
+      {
+        "title": "Company",
+        "links": [
+          { "label": "About Us", "href": "/about" },
+          { "label": "Travel FAQs", "href": "/faq" },
+          { "label": "Plan Custom Trip", "href": "/contact" }
         ]
       }
     ],
-    "copyright": "© {year} {name}. All rights reserved."
+    "copyright": "© 2026 Aravalli Trails & Expeditions. All rights reserved."
   },
   "seo": {
-    "titleTemplate": "%s | Sample Business",
-    "defaultTitle": "Sample Business | Reliable local service in Pune",
-    "description": "Sample Business offers reliable, fairly priced local services in Pune. Call or WhatsApp to book a visit.",
-    "keywords": ["local service Pune", "Sample Business", "Pune"],
+    "titleTemplate": "%s | Aravalli Trails & Expeditions",
+    "defaultTitle": "Aravalli Trails & Expeditions — Curated India Tours from Jaipur",
+    "description": "Explore Rajasthan heritage circuits, Spiti & Ladakh overland expeditions, and Kerala backwater retreats with transparent INR pricing.",
+    "keywords": ["India tour operator", "Jaipur travel agency", "Rajasthan tour packages", "Spiti Valley expedition", "Kerala houseboat tour"],
     "noindex": true
   },
   "compliance": {
-    "cookieNotice": true,
+    "cookieNotice": false,
     "legalPages": {
       "privacy": true,
       "terms": true,
       "refund": true,
       "shipping": false
     },
-    "legalLastUpdated": "2026-12-01",
-    "jurisdiction": "Pune, Maharashtra"
+    "legalLastUpdated": "2026-01-15",
+    "jurisdiction": "Jaipur, Rajasthan, India",
+    "gstin": "08AABCA0000A1Z5 (Sample)",
+    "licenseNumber": "MOT-RJ-2012-048"
   },
   "features": {
     "lite": false,
@@ -98,157 +95,322 @@
     "themeToggle": true
   },
   "theme": {
-    "defaultMode": "light"
+    "defaultMode": "light",
+    "colorPreset": "saffron"
   },
   "demoBadge": {
     "enabled": true,
-    "label": "Demo website by Web Tattva",
+    "label": "Demo Site · Sample Content",
     "href": "https://webtattva.com"
   },
   "forms": {
     "endpoint": ""
   },
+  "blocks": {
+    "trustBadges": {
+      "eyebrow": "Why Travel With Us",
+      "title": "Built for unhurried, reliable Indian travel",
+      "subtitle": "Every route is field-tested from our Jaipur desk with vetted stays and clear INR pricing."
+    },
+    "parallaxStory": {
+      "eyebrow": "Parallax Destination Stories",
+      "title": "Three landscapes, three ways to experience India",
+      "subtitle": "Scroll through our signature destination chapters before diving into day-wise itineraries.",
+      "chapters": [
+        {
+          "id": "chapter-rajasthan",
+          "region": "Rajasthan · West India",
+          "tag": "Chapter 01 · Forts & Dunes",
+          "title": "From Amber's sandstone ramparts to starlit Thar dunes",
+          "summary": "Wake before the tour buses in Jaipur, cross Lake Pichola at golden hour, and spend a quiet night in Jaisalmer's desert sands.",
+          "ctaLabel": "View 7-Day Rajasthan Itinerary",
+          "listingSlug": "royal-rajasthan-heritage-circuit",
+          "layers": {
+            "backdrop": {
+              "src": "/images/hero-jaipur.webp",
+              "alt": "Amber Fort ramparts and palace walls in Jaipur",
+              "width": 1280,
+              "height": 854
+            },
+            "midground": {
+              "src": "/images/tour-udaipur.webp",
+              "alt": "Udaipur City Palace overlooking Lake Pichola",
+              "width": 1200,
+              "height": 900
+            },
+            "foreground": {
+              "src": "/images/tour-jaisalmer.webp",
+              "alt": "Camels traversing golden Thar desert dunes",
+              "width": 1200,
+              "height": 800
+            },
+            "detail": {
+              "src": "/images/tour-rajasthan.webp",
+              "alt": "Heritage palace reflection on calm water",
+              "width": 1200,
+              "height": 900
+            }
+          }
+        },
+        {
+          "id": "chapter-himalayas",
+          "region": "Spiti & Ladakh · Trans-Himalaya",
+          "tag": "Chapter 02 · High Passes",
+          "title": "Monasteries, glacial lakes, and 4,500-metre passes",
+          "summary": "Acclimatisation-first overland routes in 4x4 SUVs with oxygen support, warm homestays, and certified mountain leaders.",
+          "ctaLabel": "Explore 8-Day Spiti Expedition",
+          "listingSlug": "spiti-valley-overland-expedition",
+          "layers": {
+            "backdrop": {
+              "src": "/images/parallax-peaks.webp",
+              "alt": "Snow-capped Himalayan peaks above clouds",
+              "width": 1400,
+              "height": 933
+            },
+            "midground": {
+              "src": "/images/tour-ladakh.webp",
+              "alt": "High-altitude valley in Ladakh",
+              "width": 1200,
+              "height": 675
+            },
+            "foreground": {
+              "src": "/images/tour-spiti.webp",
+              "alt": "Overland mountain trail through Spiti Valley",
+              "width": 1200,
+              "height": 800
+            },
+            "detail": {
+              "src": "/images/guide-ridge.webp",
+              "alt": "Trekker standing on mountain ridge",
+              "width": 800,
+              "height": 800
+            }
+          }
+        },
+        {
+          "id": "chapter-kerala",
+          "region": "Kerala · South India",
+          "tag": "Chapter 03 · Canals & Mist",
+          "title": "Tea-draped hills descending into palm-lined backwaters",
+          "summary": "Pair colonial Fort Kochi and Munnar's misty estates with a private staffed houseboat drifting across Vembanad's quiet canals.",
+          "ctaLabel": "See 5-Day Kerala Retreat",
+          "listingSlug": "kerala-backwaters-tea-hills-retreat",
+          "layers": {
+            "backdrop": {
+              "src": "/images/tour-kerala.webp",
+              "alt": "Wooden houseboat on Kerala backwaters",
+              "width": 1200,
+              "height": 800
+            },
+            "midground": {
+              "src": "/images/tour-kerala-sunset.webp",
+              "alt": "Golden sunset over calm backwaters",
+              "width": 1200,
+              "height": 844
+            },
+            "foreground": {
+              "src": "/images/tour-meghalaya.webp",
+              "alt": "Lush green waterfall and forest canopy",
+              "width": 1200,
+              "height": 900
+            },
+            "detail": {
+              "src": "/images/guide-ghats.webp",
+              "alt": "Wooden boats along calm river edge",
+              "width": 800,
+              "height": 800
+            }
+          }
+        }
+      ]
+    },
+    "featuredListings": {
+      "eyebrow": "Curated Packages",
+      "title": "Featured tours & day-wise itineraries",
+      "subtitle": "Compare packages side by side, save favourites, or open any tour for its full day-by-day plan."
+    },
+    "areas": {
+      "eyebrow": "Destinations",
+      "title": "Browse by Indian region",
+      "subtitle": "Select a region to filter active departures, routes, and INR starting prices."
+    },
+    "process": {
+      "eyebrow": "How It Works",
+      "title": "From shortlist to departure in four clear steps"
+    },
+    "stats": {
+      "eyebrow": "Track Record",
+      "title": "Twelve years of field-tested logistics"
+    },
+    "reviews": {
+      "eyebrow": "Traveller Notes",
+      "title": "Stories from recent departures"
+    },
+    "agents": {
+      "eyebrow": "Regional Directors",
+      "title": "Meet the specialists planning your route",
+      "subtitle": "Every itinerary is overseen by a regional lead who knows the roads, passes, and stays firsthand."
+    },
+    "faq": {
+      "eyebrow": "Common Questions",
+      "title": "Permits, pacing, and INR bookings explained"
+    },
+    "values": {
+      "eyebrow": "Our Principles",
+      "title": "How we design every route"
+    },
+    "similarListings": {
+      "title": "Similar tours you may like",
+      "subtitle": "Compare routes in the same region or travel style."
+    },
+    "map": {
+      "title": "Our Jaipur desk & regional route pins"
+    },
+    "cta": {
+      "title": "Ready to tailor your next Indian journey?",
+      "subtitle": "Share your preferred dates and group size — our Jaipur desk replies with a custom day-wise plan within 24 hours.",
+      "primary": { "label": "Request Custom Itinerary", "href": "/contact" },
+      "secondary": { "label": "Browse All Tours", "href": "/listings" }
+    }
+  },
   "pages": {
     "home": {
       "seo": {
-        "title": "Reliable local service in Pune",
-        "description": "Sample Business offers reliable, fairly priced local services in Pune. Call or WhatsApp to book a visit."
+        "title": "Curated India Tours & Parallax Destination Stories",
+        "description": "Jaipur-based tour operator offering Rajasthan heritage circuits, Spiti & Ladakh expeditions, and Kerala backwater retreats."
       },
       "hero": {
-        "eyebrow": "Serving Pune since 2015",
-        "title": "Reliable local service, done right the first time",
-        "subtitle": "Friendly experts, honest prices and on-time visits. Tell us what you need and we will take it from there.",
-        "primaryCta": { "label": "Book a visit", "href": "/contact" },
-        "secondaryCta": { "label": "Our services", "href": "/services" },
-        "highlights": ["Same-week appointments", "Transparent pricing", "Trained, verified staff"],
+        "eyebrow": "Jaipur · Pan-India Expeditions",
+        "title": "Journeys shaped by India's landscapes, paced for real discovery.",
+        "subtitle": "Private heritage circuits, small-group Himalayan overlands, and slow backwater retreats with transparent INR pricing and day-wise itineraries.",
+        "primaryCta": { "label": "Explore All Tours", "href": "/listings" },
+        "secondaryCta": { "label": "Plan a Custom Trip", "href": "/contact" },
         "image": {
-          "src": "/images/placeholder-hero.webp",
-          "alt": "Illustration of our team at work",
-          "width": 1200,
-          "height": 900
-        }
+          "src": "/images/hero-jaipur.webp",
+          "alt": "Amber Fort overlooking Jaipur hills at golden hour",
+          "width": 1280,
+          "height": 854
+        },
+        "badges": ["MOT Approved", "Transparent INR", "24×7 Jaipur Desk"]
       },
-      "services": {
-        "eyebrow": "What we do",
-        "title": "Services built around you",
-        "subtitle": "Pick a service to see what is included, or message us for something custom."
+      "sections": [
+        "hero",
+        "trustBadges",
+        "parallaxStory",
+        "featuredListings",
+        "areas",
+        "process",
+        "stats",
+        "reviews",
+        "faq",
+        "cta"
+      ]
+    },
+    "listings": {
+      "seo": {
+        "title": "All Tour Packages & Expeditions",
+        "description": "Filter India tour packages by region, travel style, and INR budget. Switch between grid, list, and interactive map views."
       },
-      "stats": {
-        "title": "Trusted by our neighbours"
+      "header": {
+        "title": "All Tour Packages",
+        "subtitle": "Filter by region, travel style, or INR budget — switch between grid, list, and map views."
       },
-      "testimonials": {
-        "eyebrow": "Reviews",
-        "title": "What our customers say"
-      },
-      "video": {
-        "eyebrow": "Watch",
-        "title": "See how we work",
-        "subtitle": "A two-minute look behind the scenes."
-      },
-      "faq": {
-        "eyebrow": "FAQ",
-        "title": "Questions, answered"
-      },
-      "cta": {
-        "title": "Ready when you are",
-        "subtitle": "Call, WhatsApp or send a message. We usually reply within an hour on working days.",
-        "primary": { "label": "Contact us", "href": "/contact" },
-        "secondary": { "label": "View services", "href": "/services" }
+      "sections": ["listingsExplorer", "cta"]
+    },
+    "listingDetail": {
+      "seo": {
+        "title": "Tour Itinerary & Details",
+        "description": "Full day-wise itinerary, inclusions, route map, and enquiry form."
       }
+    },
+    "compare": {
+      "seo": {
+        "title": "Compare Tour Packages",
+        "description": "Compare up to three Indian tour itineraries side by side by duration, INR price, season, and inclusions."
+      },
+      "header": {
+        "title": "Compare Itineraries",
+        "subtitle": "Select up to three packages to compare INR pricing, duration, group size, and seasons side by side."
+      },
+      "sections": ["compareBoard", "cta"]
+    },
+    "agents": {
+      "seo": {
+        "title": "Regional Tour Directors & Guides",
+        "description": "Meet our Jaipur, Leh, and Kochi regional specialists who design and lead every departure."
+      },
+      "header": {
+        "title": "Regional Directors & Guides",
+        "subtitle": "Talk directly with the specialist who designed your route."
+      },
+      "sections": ["agentsDirectory", "stats", "cta"]
     },
     "about": {
       "seo": {
-        "title": "About us",
-        "description": "Meet the team behind Sample Business and learn how we work."
+        "title": "About Aravalli Trails & Expeditions",
+        "description": "Founded in Jaipur in 2012, we craft slow, logistics-backed journeys across India."
       },
       "header": {
-        "title": "About Sample Business",
-        "subtitle": "A small, local team that cares about doing the job properly."
+        "title": "About Aravalli Trails",
+        "subtitle": "Founded in Jaipur in 2012 with one belief: great Indian travel depends on local pacing and honest logistics."
       },
       "story": {
-        "title": "Our story",
+        "eyebrow": "Our Story",
+        "title": "From a two-car Jaipur desk to pan-India expeditions",
         "paragraphs": [
-          "We started in 2015 with one simple promise: turn up on time, explain things clearly and charge a fair price.",
-          "Today our team serves hundreds of homes and businesses across Pune, and most of our new customers come from word of mouth."
+          "Aravalli Trails began on Mirza Ismail Road in Jaipur, helping families and solo travellers explore Rajasthan without rushed bus schedules or commission-driven detours.",
+          "Today, our regional leads in Jaipur, Leh, and Fort Kochi personally inspect every heritage haveli, mountain camp, and houseboat before it enters an itinerary."
         ],
         "image": {
-          "src": "/images/placeholder-about.webp",
-          "alt": "Our team in the office",
+          "src": "/images/tour-udaipur.webp",
+          "alt": "Historic palace courtyard and lake view in Rajasthan",
           "width": 1200,
           "height": 900
         }
       },
-      "values": {
-        "eyebrow": "How we work",
-        "title": "What you can expect",
-        "items": [
-          { "icon": "clock", "title": "On time", "description": "We confirm a time slot and keep it." },
-          { "icon": "shield-check", "title": "Honest pricing", "description": "Clear quotes before any work starts." },
-          { "icon": "smile", "title": "Friendly team", "description": "Trained, verified and polite staff." }
-        ]
-      },
-      "team": {
-        "eyebrow": "Team",
-        "title": "The people you will meet"
-      },
-      "stats": {
-        "title": "In numbers"
-      }
-    },
-    "services": {
-      "seo": {
-        "title": "Services",
-        "description": "Explore the services offered by Sample Business in Pune."
-      },
-      "header": {
-        "title": "Our services",
-        "subtitle": "Everything we offer, with clear pricing and no surprises."
-      },
-      "detail": {
-        "featuresTitle": "What is included",
-        "ctaTitle": "Interested in this service?",
-        "ctaSubtitle": "Call or WhatsApp us and we will help you book a convenient slot."
-      }
-    },
-    "gallery": {
-      "seo": {
-        "title": "Gallery",
-        "description": "Photos of our recent work and our workplace."
-      },
-      "header": {
-        "title": "Gallery",
-        "subtitle": "A look at our recent work."
-      }
+      "values": [
+        {
+          "icon": "compass",
+          "title": "Acclimatisation & Pacing First",
+          "description": "We never cram 400 km drives into mountain days or rush heritage walks at noon."
+        },
+        {
+          "icon": "shield-check",
+          "title": "No Commission Stops",
+          "description": "Drivers and guides are paid fairly so your time is never diverted to tourist emporiums."
+        },
+        {
+          "icon": "users",
+          "title": "Direct Regional Accountability",
+          "description": "One dedicated trip captain and our 24×7 Jaipur operations desk stay with you end-to-end."
+        }
+      ],
+      "sections": ["story", "values", "stats", "agents", "cta"]
     },
     "faq": {
       "seo": {
-        "title": "Frequently asked questions",
-        "description": "Answers to common questions about our services, pricing and bookings."
+        "title": "Frequently Asked Questions",
+        "description": "Answers on customising itineraries, Inner Line Permits, INR deposits, and cancellation terms."
       },
       "header": {
-        "title": "Frequently asked questions",
-        "subtitle": "Cannot find your answer? Call or WhatsApp us."
+        "title": "Travel FAQs",
+        "subtitle": "Everything you need to know about permits, customisation, and INR bookings."
       }
     },
     "contact": {
       "seo": {
-        "title": "Contact us",
-        "description": "Call, WhatsApp, email or visit Sample Business in Pune."
+        "title": "Plan a Trip & Contact Us",
+        "description": "Reach our Jaipur travel desk by form, phone, or WhatsApp for a tailored day-wise itinerary."
       },
       "header": {
-        "title": "Contact us",
-        "subtitle": "We usually reply within an hour on working days."
+        "title": "Plan Your Journey",
+        "subtitle": "Tell us where you want to go, your dates, and group size — we will send a custom day-wise plan."
       },
-      "form": {
-        "title": "Send us a message",
-        "subtitle": "Share a few details and we will get back to you."
-      },
-      "info": {
-        "title": "Reach us directly"
-      },
-      "map": {
-        "title": "Find us"
-      }
+      "formTitle": "Request a Custom Itinerary",
+      "formSubtitle": "No spam, no automated quotes. A regional specialist replies within one business day.",
+      "detailsTitle": "Jaipur Operations Desk",
+      "branchesTitle": "Seasonal & Regional Desks",
+      "sections": ["contactMain", "map"]
     }
   },
   "ui": {
@@ -258,93 +420,195 @@
     "closeMenu": "Close menu",
     "close": "Close",
     "breadcrumb": "Breadcrumb",
-    "menuTitle": "Menu",
-    "toggleTheme": "Toggle dark mode",
-    "callNow": "Call now",
+    "menuTitle": "Navigation",
+    "toggleTheme": "Toggle colour mode",
+    "callNow": "Call Us",
     "whatsapp": "WhatsApp",
-    "whatsappAria": "Chat with us on WhatsApp",
-    "email": "Email us",
-    "getDirections": "Get directions",
-    "learnMore": "Learn more",
-    "viewAll": "View all",
-    "backToServices": "All services",
+    "whatsappAria": "Chat on WhatsApp",
+    "email": "Email",
+    "getDirections": "Get Directions",
+    "learnMore": "Learn More",
+    "viewAll": "View All Tours",
+    "viewDetails": "View Itinerary",
+    "backToListings": "Back to all tours",
     "sampleBadge": "Sample",
-    "externalLinkSuffix": "(opens in a new tab)",
+    "externalLinkSuffix": "(opens in new tab)",
     "contactInfo": {
       "phone": "Phone",
       "email": "Email",
-      "address": "Address",
-      "hours": "Opening hours",
+      "address": "Jaipur Office",
+      "hours": "Desk Hours",
       "closed": "Closed"
     },
     "days": {
-      "Mo": "Monday",
-      "Tu": "Tuesday",
-      "We": "Wednesday",
-      "Th": "Thursday",
-      "Fr": "Friday",
-      "Sa": "Saturday",
-      "Su": "Sunday"
+      "Mo": "Mon",
+      "Tu": "Tue",
+      "We": "Wed",
+      "Th": "Thu",
+      "Fr": "Fri",
+      "Sa": "Sat",
+      "Su": "Sun"
     },
     "map": {
-      "load": "Show map",
-      "note": "The map is loaded from Google Maps only when you click.",
-      "iframeTitle": "Map showing our location"
+      "load": "Load interactive map",
+      "interactiveLabel": "Interactive route map",
+      "note": "Click any pin to preview package, or load live OpenStreetMap.",
+      "liteNote": "Static pin locator (Lite mode enabled).",
+      "iframeTitle": "Route pins map",
+      "pinCountLabel": "{count} destinations pinned",
+      "resetFilter": "Reset map filter",
+      "openStreetMapAttribution": "© OpenStreetMap contributors"
     },
-    "video": {
-      "play": "Play video"
+    "search": {
+      "keywordPlaceholder": "Search destination, fort, trek, or circuit...",
+      "areaAll": "All Regions",
+      "purposeAll": "All Styles",
+      "typeAll": "All Types",
+      "budgetAll": "Any Budget (INR)",
+      "submitLabel": "Search Tours",
+      "quickAreasLabel": "Popular regions:"
+    },
+    "filters": {
+      "title": "Filters",
+      "areaLabel": "Region",
+      "purposeLabel": "Travel Style",
+      "typeLabel": "Listing Type",
+      "budgetLabel": "Budget (INR)",
+      "savedOnlyLabel": "Saved",
+      "clearAll": "Clear all",
+      "sortLabel": "Sort by",
+      "resultsCount": "{count} tours found",
+      "noResultsTitle": "No matching tours",
+      "noResultsBody": "Try clearing one or more filters or broadening your INR budget range.",
+      "viewGrid": "Grid",
+      "viewList": "List",
+      "viewMap": "Map",
+      "sortOptions": {
+        "featured": "Featured first",
+        "priceAsc": "Price: Low to High",
+        "priceDesc": "Price: High to Low",
+        "newest": "Newest added"
+      },
+      "budgetRanges": [
+        { "id": "under-25k", "label": "Under ₹25,000", "min": 0, "max": 25000 },
+        { "id": "25k-35k", "label": "₹25,000 – ₹35,000", "min": 25000, "max": 35000 },
+        { "id": "above-35k", "label": "₹35,000+", "min": 35000, "max": null }
+      ]
+    },
+    "listing": {
+      "badges": {
+        "available": "Available",
+        "featured": "Featured",
+        "new": "New",
+        "sold": "Sold Out"
+      },
+      "save": "Save tour",
+      "saved": "Saved",
+      "compareAdd": "Compare",
+      "compareAdded": "In Compare",
+      "compareNow": "Compare Selected",
+      "shareWhatsapp": "Share on WhatsApp",
+      "whatsappTemplate": "Hi! Looking at {title} ({price}) on {business}: {url}",
+      "specsTitle": "Trip At a Glance",
+      "highlightsTitle": "Tour Highlights",
+      "overviewTitle": "Journey Overview",
+      "locationTitle": "Route Pin & Starting Hub",
+      "itineraryTitle": "Day-Wise Itinerary",
+      "inclusionsTitle": "What's Included",
+      "exclusionsTitle": "What's Excluded",
+      "agentTitle": "Your Regional Director",
+      "enquiryTitle": "Enquire About This Tour",
+      "enquirySubtitle": "Ask for custom dates, hotel upgrades, or group rates.",
+      "galleryLabel": "Tour photo gallery",
+      "openLightbox": "View photos",
+      "prevImage": "Previous photo",
+      "nextImage": "Next photo"
+    },
+    "emi": {
+      "title": "EMI Calculator",
+      "subtitle": "Estimate monthly instalments for property or vehicle listings.",
+      "propertyPriceLabel": "Asset Price",
+      "downPaymentLabel": "Down Payment",
+      "interestRateLabel": "Interest Rate (p.a.)",
+      "tenureLabel": "Tenure",
+      "monthlyEmiLabel": "Estimated Monthly EMI",
+      "loanAmountLabel": "Loan Principal",
+      "totalInterestLabel": "Total Interest",
+      "totalPayableLabel": "Total Payable",
+      "disclaimer": "Indicative calculation only. Actual terms depend on bank sanction."
+    },
+    "compare": {
+      "emptyTitle": "No tours selected to compare",
+      "emptyBody": "Click Compare on any tour card or add packages below to inspect them side by side.",
+      "browseCta": "Browse All Tours",
+      "addPlaceholder": "+ Add a tour to compare",
+      "removeLabel": "Remove",
+      "clearAll": "Clear comparison",
+      "maxReached": "Maximum 3 tours can be compared side by side.",
+      "priceRow": "Package Price",
+      "areaRow": "Region",
+      "purposeRow": "Travel Style",
+      "typeRow": "Category",
+      "statusRow": "Availability"
+    },
+    "agents": {
+      "experienceSuffix": "yrs exp.",
+      "areasLabel": "Regions",
+      "specialtiesLabel": "Specialties",
+      "licenseLabel": "License",
+      "callLabel": "Call",
+      "whatsappLabel": "WhatsApp"
     },
     "cookie": {
-      "message": "We use only essential cookies and local storage to run this site. Embedded maps and videos load only when you click them.",
-      "accept": "OK",
-      "decline": "Dismiss",
-      "policyLink": "Privacy policy"
-    },
-    "form": {
-      "labels": {
-        "name": "Your name",
-        "phone": "Phone number",
-        "email": "Email",
-        "service": "Service",
-        "message": "How can we help?",
-        "consent": "I agree to be contacted about my enquiry and accept the privacy policy."
-      },
-      "placeholders": {
-        "name": "Full name",
-        "phone": "+91 98765 43210",
-        "email": "you@example.com",
-        "message": "Tell us a little about what you need"
-      },
-      "optional": "optional",
-      "selectService": "Not sure yet",
-      "submit": "Send message",
-      "submitting": "Sending…",
-      "successTitle": "Thank you!",
-      "successMessage": "Your message has been received. We will get back to you shortly.",
-      "errorMessage": "Something went wrong. Please try again, or call or WhatsApp us.",
-      "errors": {
-        "required": "This field is required.",
-        "invalidEmail": "Please enter a valid email address.",
-        "invalidPhone": "Please enter a valid phone number.",
-        "tooShort": "This is too short.",
-        "tooLong": "This is too long.",
-        "consent": "Please accept to continue."
-      }
-    },
-    "footer": {
-      "contact": "Contact",
-      "legal": "Legal",
-      "followUs": "Follow us",
-      "gstin": "GSTIN"
+      "message": "We use essential browser storage to remember your saved tours.",
+      "accept": "Accept",
+      "decline": "Decline",
+      "policyLink": "Privacy Policy"
     },
     "legal": {
       "lastUpdated": "Last updated"
     },
+    "footer": {
+      "followUs": "Follow Us",
+      "contact": "Jaipur Desk",
+      "legal": "Policies",
+      "gstin": "GSTIN"
+    },
+    "form": {
+      "nameLabel": "Full Name",
+      "namePlaceholder": "e.g. Aarav Sharma",
+      "phoneLabel": "Phone / WhatsApp",
+      "phonePlaceholder": "+91 98290 00000",
+      "emailLabel": "Email (optional)",
+      "emailPlaceholder": "you@example.com",
+      "listingLabel": "Interested Tour (optional)",
+      "listingNone": "General custom trip enquiry",
+      "messageLabel": "Travel Dates & Notes",
+      "messagePlaceholder": "Tell us your preferred month, number of travellers, and interests...",
+      "consentPrefix": "I agree to be contacted regarding this trip enquiry per the",
+      "consentLink": "Privacy Policy",
+      "submit": "Send Enquiry",
+      "submitting": "Sending...",
+      "successTitle": "Enquiry Received",
+      "successBody": "Our Jaipur operations desk will respond with a tailored day-wise plan within 24 hours.",
+      "referenceLabel": "Reference ID",
+      "sendAnother": "Send another enquiry",
+      "errors": {
+        "required": "This field is required.",
+        "tooShort": "Please enter a bit more detail.",
+        "tooLong": "Input is too long.",
+        "invalidPhone": "Enter a valid 10-digit Indian or international phone number.",
+        "invalidEmail": "Enter a valid email address.",
+        "consent": "Please accept the privacy notice to continue.",
+        "submitFailed": "Could not send right now. Please call or WhatsApp us."
+      }
+    },
     "notFound": {
-      "code": "404",
-      "title": "Page not found",
-      "message": "The page you are looking for does not exist or has moved.",
-      "cta": "Back to home"
+      "eyebrow": "404 · Off the Map",
+      "title": "This trail doesn't exist",
+      "body": "The page or itinerary you're looking for may have moved or been archived.",
+      "homeCta": "Back to Home",
+      "listingsCta": "Browse All Tours"
     }
   }
 }

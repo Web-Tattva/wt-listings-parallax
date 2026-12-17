@@ -19,7 +19,7 @@ import { OG_IMAGE_PATH } from "@/lib/seo/og";
 import { telHref, whatsappHref } from "@/lib/site-utils";
 import { cn } from "@/lib/utils";
 import { fontVariables } from "@/theme/fonts";
-import { tokensToCss } from "@/theme/tokens";
+import { resolveTokens, tokensToCss } from "@/theme/tokens";
 
 export async function generateMetadata(): Promise<Metadata> {
   return rootMetadata(await getSite());
@@ -37,7 +37,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
     <html lang={site.locale} className={fontVariables} suppressHydrationWarning>
       <head>
         <ThemeScript site={site} />
-        <style dangerouslySetInnerHTML={{ __html: tokensToCss() }} />
+        <style dangerouslySetInnerHTML={{ __html: tokensToCss(resolveTokens(site.theme.colorPreset)) }} />
         <noscript>
           <style>{"[data-reveal]{opacity:1!important;transform:none!important}"}</style>
         </noscript>

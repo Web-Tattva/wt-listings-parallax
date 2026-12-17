@@ -1,6 +1,26 @@
 [
-  { "value": "10+", "label": "Years of experience", "sample": true },
-  { "value": "2,500+", "label": "Happy customers", "sample": true },
-  { "value": "4.8/5", "label": "Average rating", "sample": true },
-  { "value": "7 days", "label": "Booking window", "sample": true }
+  {
+    "value": "4,200+",
+    "label": "Travellers Hosted",
+    "note": "Across domestic & bespoke circuits",
+    "sample": true
+  },
+  {
+    "value": "18",
+    "label": "Indian States Covered",
+    "note": "From Ladakh to Kerala",
+    "sample": true
+  },
+  {
+    "value": "98%",
+    "label": "On-Time Departure Rate",
+    "note": "Vetted fleet & backup vehicles",
+    "sample": true
+  },
+  {
+    "value": "14 yrs",
+    "label": "Jaipur Field Experience",
+    "note": "Founded in 2012",
+    "sample": true
+  }
 ]
