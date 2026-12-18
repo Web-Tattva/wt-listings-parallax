@@ -26,7 +26,7 @@ export function ValuesSection({ id, tone = "default", copy, values }: ValuesSect
         {values.map((val) => (
           <div
             key={val.title}
-            className="rounded-xl border border-border bg-card p-5 shadow-sm"
+            className="rounded-xl border border-border bg-card p-5 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md"
           >
             <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-accent text-accent-foreground">
               <Icon name={val.icon} className="h-5 w-5" />
